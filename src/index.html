@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hola es Anyi!!!</title>
+
+  <!-- Fuente moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #0b1220;
+      --accent: #38bdf8;
+      --muted: #9aa6bf;
+      --glass: rgba(255,255,255,0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      font-family: "Inter", system-ui, sans-serif;
+      background:
+        radial-gradient(600px 400px at 10% 10%, rgba(56,189,248,0.08), transparent 10%),
+        linear-gradient(180deg, #071025 0%, #071223 60%, #061021 100%);
+      color: #e6eef8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.04);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .hero { padding: 8px 12px; }
+    h1 {
+      font-size: clamp(1.6rem, 2.5vw, 2.4rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      color: #f8fbff;
+    }
+    p.lead {
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+    .features {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .chip {
+      background: var(--glass);
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius: 12px;
+      padding: 18px;
+      border: 1px solid rgba(255,255,255,0.03);
+      box-shadow: 0 6px 18px rgba(2,6,23,0.5);
+    }
+    .right {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: stretch;
+    }
+    .big {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .logo {
+      width: 64px; height: 64px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), #60a5fa);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #022235;
+      font-size: 1.4rem;
+      box-shadow: 0 6px 18px rgba(32,128,192,0.08);
+    }
+    .stat {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #e9f9ff;
+    }
+    .muted { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      background: linear-gradient(90deg, var(--accent), #60a5fa);
+      color: #022235;
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(96,165,250,0.12);
+    }
+    footer {
+      grid-column: 1 / -1;
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width:880px) {
+      .container { grid-template-columns: 1fr; padding: 18px; }
+      .right { order: -1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>¡Hola Mundo!</h1>
+      <p class="lead">
+         creado por <strong>Anyi Rodríguez</strong> para <strong>Electiva 2</strong>.  
+      </p>
+
+      <div class="features">
+        <span class="chip">Holis</span>
+      </div>
+
+    
+    </div>
+
+    <aside class="right">
+      <div class="card big">
+        <div class="logo">AR</div>
+        <div>
+          <div class="stat">No se que poner</div>
+          <div class="muted">Contenedor: <strong>nginx_holamundo</strong></div>
+        </div>
+      </div>
+    </aside>
+
+    <footer>
+      <div>Hecho con 💙 por Anyi Rodríguez — Electiva 2</div>
+      <div>Versión: <strong>1.0</strong></div>
+    </footer>
+  </div>
+</body>
+</html>
